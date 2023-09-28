@@ -26,9 +26,9 @@ Our goal with this wiki is to make it easier for you to understand and implement
 
 If you're new to the project or want to dive right into the templates, the following sections will help you get started:
 
-- [Templates Overview](link-to-templates-overview): Explore an overview of the available templates and their use cases.
-- [How to Use Templates](link-to-how-to-use-templates): Find step-by-step guides on implementing the templates for various use cases.
-- [Contributing to the Project](link-to-contributing): Learn how you can contribute to this project and make it even better.
+- [Templates Overview](https://github.com/PhreakPlague/Tech-Support-Ticket-Template/wiki/Templates-Overview): Explore an overview of the available templates and their use cases.
+- [How to Use Templates](https://github.com/PhreakPlague/Tech-Support-Ticket-Template/wiki/How-to-Use-Templates): Find step-by-step guides on implementing the templates for various use cases.
+- [Contributing to the Project](https://github.com/PhreakPlague/Tech-Support-Ticket-Template/wiki/Contributing-to-the-Project): Learn how you can contribute to this project and make it even better.
 
 ## Conclusion
 

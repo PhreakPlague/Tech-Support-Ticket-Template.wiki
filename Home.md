@@ -12,7 +12,7 @@ Our primary focus in this wiki is to provide comprehensive information about the
 
 ### How-To Guides
 
-We understand that not everyone is familiar with the technical aspects of implementing support templates. That's why we've included step-by-step "How-To" guides. Whether you're new to HTML and mailto links or need a refresher on these topics, our guides aim to make it easy for you to deploy these templates within your organization.
+We understand that not everyone is familiar with the technical aspects of implementing support templates. That's why we've included step-by-step "How-To" guides. Whether you're new to HTML and mailto links or need a refresher on these topics, our guides aim to make it easy for you to deploy these templates within your organization at a basic level. Feel free to use and optimise these templates for more elaboarte deployments should you wish.
 
 ## Project Collaboration
 
